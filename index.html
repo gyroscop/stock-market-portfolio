@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Stock Market Portfolio</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	</head>
+	<body>
+		<div class="page-shell">
+			<header class="site-header">
+				<div class="brand">
+					<span class="brand-mark">S</span>
+					<div>
+						<p class="eyebrow">Portfolio dashboard</p>
+						<h1>Stock Market Portfolio</h1>
+					</div>
+				</div>
+				<p class="header-copy">
+					Track holdings, explore performance trends, and review investment
+					details with a refined market overview.
+				</p>
+			</header>
+
+			<main class="dashboard">
+				<section class="panel chart-panel" aria-labelledby="chart-title">
+					<div class="panel-heading">
+						<div>
+							<p class="eyebrow">Chart section</p>
+							<h2 id="chart-title">Market performance</h2>
+						</div>
+						<div
+							class="range-controls"
+							role="group"
+							aria-label="Select chart range"
+						>
+							<button type="button" aria-pressed="true">1D</button>
+							<button type="button">1W</button>
+							<button type="button">1M</button>
+							<button type="button">1Y</button>
+						</div>
+					</div>
+
+					<div
+						class="chart-card"
+						role="img"
+						aria-label="Line chart showing stock portfolio performance over time"
+					>
+						<div
+							class="chart-container"
+							style="position: relative; height: 350px; width: 100%"
+						>
+							<canvas id="stockChart" class="chart-graphic"></canvas>
+						</div>
+						<div
+							class="chart-stats"
+							style="display: flex; gap: 20px; margin-top: 20px; padding: 10px"
+						>
+							<!-- Stats will be populated by JS -->
+						</div>
+					</div>
+				</section>
+
+				<aside class="panel list-panel" aria-labelledby="list-title">
+					<div class="panel-heading">
+						<div>
+							<p class="eyebrow">List section</p>
+							<h2 id="list-title">Holdings overview</h2>
+						</div>
+						<span class="badge">4 stocks</span>
+					</div>
+
+					<ul class="stock-list">
+						<!-- <li>
+							<button type="button">
+								<div>
+									<p class="stock-name">Aurum Tech</p>
+									<p class="stock-symbol">AUT</p>
+								</div>
+								<div class="stock-data">
+									<span>Book value</span>
+									<strong>$31,400</strong>
+								</div>
+								<span class="profit positive">+12.3%</span>
+							</button>
+						</li>
+						-->
+					</ul>
+				</aside>
+
+				<section class="panel detail-panel" aria-labelledby="details-title">
+					<div class="panel-heading">
+						<div>
+							<p class="eyebrow">Detail section</p>
+							<h2 id="details-title">Selected stock summary</h2>
+						</div>
+						<span class="pill">Aurum Tech</span>
+					</div>
+					<div class="detail-grid">
+						<div class="detail-stat">
+							<p class="stat-label">Book value</p>
+							<p class="stat-value bookVal">$31,400</p>
+						</div>
+						<div class="detail-stat">
+							<p class="stat-label">Profit</p>
+							<p class="stat-value positive profitVal">+12.3%</p>
+						</div>
+						<!-- <div class="detail-stat">
+							<p class="stat-label">Market cap</p>
+							<p class="stat-value marketCap">$68.2B</p>
+						</div> -->
+					</div>
+					<div class="detail-copy">
+						<p class="summary">
+							Aurum Tech is a premium growth holding focused on next-generation
+							semiconductor solutions and intelligent automation. The position
+							demonstrates stable performance, driven by strong sector demand
+							and resilient earnings momentum.
+						</p>
+						<!-- <ul>
+							<li>Consistent revenue expansion over the last quarter</li>
+							<li>Premium valuation anchored by innovation pipeline</li>
+							<li>Balanced risk profile with defensive cash flow</li>
+						</ul> -->
+					</div>
+				</section>
+			</main>
+
+			<footer class="site-footer">
+				<p>
+					Designed with elegant market clarity and a premium visual balance.
+				</p>
+			</footer>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
